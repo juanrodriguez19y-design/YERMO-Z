@@ -1,0 +1,13 @@
+{
+  "background_color": "#202020",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Yermo Z",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Yermo Z",
+  "start_url": "/",
+  "theme_color": "#202020",
+  "id": "/YERMO-Z/",
+  "description": "Juego de supervivencia en un apocalipsis zombi. Explora, consigue recursos, cumple misiones y lucha para sobrevivir."
+}
